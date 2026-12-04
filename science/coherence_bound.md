@@ -138,16 +138,16 @@ Let $`s(\sigma)`$ count changes between consecutive matchings. Pulling the proje
 \qquad\text{(5)}
 ```
 
-On one matched edge the contribution to $`\|P_Af-f\|_1`$ is the absolute difference of its two original sine values, at most $`2\sin(\pi/n)`$. Thus
+On one matched edge the contribution to $`\lVert P_Af-f\rVert_1`$ is the absolute difference of its two original sine values, at most $`2\sin(\pi/n)`$. Thus
 
 ```math
-\|P_Af-f\|_1\le n\sin(\pi/n)\le\pi,
+\lVert P_Af-f\rVert_1\le n\sin(\pi/n)\le\pi,
 \qquad
-\|P_Bf-f\|_1\le\pi.
+\lVert P_Bf-f\rVert_1\le\pi.
 \qquad\text{(6)}
 ```
 
-Since $`\|q^{(x)}\|_\infty=1`$, the conditional mean of the signed charge statistic satisfies
+Since $`\lVert q^{(x)}\rVert_\infty=1`$, the conditional mean of the signed charge statistic satisfies
 
 ```math
 \mu_{\sigma,x}

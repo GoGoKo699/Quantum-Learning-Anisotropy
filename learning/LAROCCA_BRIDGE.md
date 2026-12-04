@@ -36,6 +36,7 @@ prerequisite.
 - [The complete separation and task-axis geometry](#8-the-complete-separation-and-task-axis-geometry)
 - [Exact decoding and measurement resources](#9-exact-decoding-and-measurement-resources)
 - [Evidence and scientific synthesis](#10-evidence-and-scientific-synthesis)
+- [Finite changes and polarity testing](#11-finite-changes-and-polarity-testing)
 
 ## 1. Targeted source readings
 
@@ -547,9 +548,9 @@ phase on the right of the corresponding first-layer Haar gate preserves
 both the ensemble and the fixed left-tangent directions. Consequently,
 
 ```math
-K=\mathrm{diag}(\kappa_\perp,\kappa_\perp,\kappa_Z),\qquad
+K=\mathrm{diag}(\kappa_{\mathrm{ph}},\kappa_{\mathrm{ph}},\kappa_Z),\qquad
 \mathbb E\mathcal G_u
-=\kappa_Zu_z^2+\kappa_\perp(u_x^2+u_y^2).
+=\kappa_Zu_z^2+\kappa_{\mathrm{ph}}(u_x^2+u_y^2).
 ```
 
 This is axial symmetry of an ensemble covariance. It does not assert
@@ -692,3 +693,27 @@ Continue through the [30 milestones](MILESTONES.md) for the project-wide
 understanding route, or use the [model](../science/model.md),
 [phase proof](../science/coherence_bound.md), and
 [density proof](../science/density_transport.md) for the exact statements.
+
+## 11. Finite changes and polarity testing
+
+Larocca et al.'s discussion of gradient concentration motivates a separate
+question about what a controller can infer from finite changes. Picture the
+two phase branches separated by the sign of a charge statistic. Remove the
+sites the controller wants to retain. Each removed site shifts the statistic
+by at most one, so the remaining sites still distinguish the two branches
+when the full mean gap is extensive. The phase contrast in the retained
+system is then bounded by the two branch errors.
+
+Allow the controller to prescribe all the new gates at chosen positions.
+A branch error is quadratic in the entries of each new gate. In this
+finite-dimensional function space, Haar averaging and a dimension bound
+control the largest error increase upon replacement. Count the allowed
+supports, then use the resulting trace-distance bound along an adaptive
+experiment. The density procedure estimates the sign of the one-body
+readout correlation directly. It counts each independent initialization
+and has the same source preparation cost as the phase experiment.
+
+Read [the finite replacement theorem](../science/sparse_edits.md) alongside
+M29–M30. As a check, distinguish the scope of the initialized-gradient
+result, the restricted polarity test, and the exact decoder available
+when the gates may be chosen freely.

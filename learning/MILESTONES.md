@@ -363,7 +363,7 @@ The allocation is **12 background/preliminaries milestones and 18 narrative/inno
 
 **Central question:** How do the density and phase bounds combine into a geometric statement for every logical label axis?
 
-**Understanding target:** Define the three-axis population-gradient covariance. Explain why an input phase on the encoded control rail implements the same logical Z rotation for every nuisance value, and why right absorption preserves all fixed left-tangent coordinates. Relate this symmetry to equal transverse responses, zero cross terms, and the axis dependence $`\kappa_\perp(u_x^2+u_y^2)+\kappa_Zu_z^2`$.
+**Understanding target:** Define the three-axis population-gradient covariance. Explain why an input phase on the encoded control rail implements the same logical Z rotation for every nuisance value, and why right absorption preserves all fixed left-tangent coordinates. Relate this symmetry to equal transverse responses, zero cross terms, and the axis dependence $`\kappa_{\mathrm{ph}}(u_x^2+u_y^2)+\kappa_Zu_z^2`$.
 
 **Dependencies and story role:** Depends on M03, M10, M14, M22, and M24. It joins both proof mechanisms into the central task-space anisotropy.
 
@@ -417,15 +417,15 @@ The allocation is **12 background/preliminaries milestones and 18 narrative/inno
 
 **Phase:** Narrative/innovation.
 
-**Central question:** What resources suffice to estimate these gradients, and what learning claims do those budgets support?
+**Central question:** Which resources suffice for gradient measurement and for finite-edit polarity testing?
 
-**Understanding target:** Relate the two native frequencies to the valid four-setting shift rule and its bounded labeled-shot estimator. Distinguish componentwise accuracy from full-vector accuracy, and include the encoder plus classifier gate cost per shot. Separate a sufficient independent-shot budget from an optimal sampling lower bound, and a density ensemble-moment floor from typical successful training.
+**Understanding target:** Relate the native frequencies to the four-setting estimator, distinguish componentwise and full-vector accuracy, and charge state preparation and classifier gates. In the separate polarity test, explain how the complement's charge measurement controls the retained phase contrast. Track the number of replaced gates, retained output qubits, drawn initializations, and specimens through the bound. Explain why a signed density readout can supply a test even though the density-gradient lower bound is an ensemble moment.
 
 **Dependencies and story role:** Depends on M03, M08, M13, M16, and M21–M28. It connects the mathematical gradient geometry to its actual measurement procedure and known exact target.
 
-**Conceptual connection:** Small initialized phase gradients, a known efficient decoder, and polynomial costs at inverse-polynomial additive precision are compatible statements. They do not establish a lower bound against every learner, collective measurement, or informed choice of parameters.
+**Conceptual connection:** A weak local derivative alone cannot rule out a useful finite change. The charge tails and Haar bound supply the additional uniform statement needed for the polarity test. The decoder uses a wider circuit choice.
 
-**Source pointers:** Anchor context: [§§II.2, III.1, and IX][larocca]. Project: [parameter-shift identity](../science/loss_and_geometry.md#8-parameter-shift-identity-for-the-actual-coordinates), [shot budgets](../science/loss_and_geometry.md#9-a-bounded-shot-estimator-and-its-resource-scope), [density probability limits](../science/loss_and_geometry.md#7-what-the-density-moment-does-and-does-not-establish), [per-example gate count](../science/data_encoding.md#8-per-example-resource-account).
+**Source pointers:** Anchor context: [§§II.2, III.1, and IX][larocca]. Project: [parameter-shift identity](../science/loss_and_geometry.md#8-parameter-shift-identity-for-the-actual-coordinates), [shot budgets](../science/loss_and_geometry.md#9-a-bounded-shot-estimator-and-its-resource-scope), [finite replacement experiment](../science/sparse_edits.md), [per-example gate count](../science/data_encoding.md#8-per-example-resource-account).
 
 ### M30: Synthesis of hydrodynamic label-axis selection
 
@@ -433,12 +433,12 @@ The allocation is **12 background/preliminaries milestones and 18 narrative/inno
 
 **Central question:** What does the full construction establish about which information produces a gradient in an expressive quantum classifier?
 
-**Understanding target:** Connect the common high-rank source and efficient decoder to both proof paths: conserved transport preserves a signed density response, while conditional concentration and a commuting projector restrict phase-sensitive interference; Parseval and Haar invariance make the latter a complete native-gradient bound. State the resulting axis covariance and separation at their proved depth scales, retaining the loss, metric, probability, and resource boundaries.
+**Understanding target:** Connect the common high-rank source and efficient decoder to both proof paths. Conserved transport preserves a signed density response, and conditional concentration restricts phase-sensitive interference. Explain how Parseval gives the native-gradient bound and how the subsystem projector and finite-dimensional Haar bound give the finite-edit result. State the depth, probability, and resource limits of each conclusion.
 
 **Dependencies and story role:** Integrates M13–M29 using the model contract in M12. This closes the narrative phase with the whole contribution, rather than an additional isolated technical topic.
 
 **Conceptual connection:** The result concerns task-dependent initialization geometry inside one large interacting sector. It sharpens the need for data, readout, and label alignment without claiming that all coherence decays, that density gradients ensure convergence, or that the structured source is quantum-hard. Its exact finite-depth statement and imported ingredients remain separately attributable.
 
-**Source pointers:** Anchor context: [§§IV.1–IV.3 and IX][larocca]. Project synthesis: [main results](../science/model.md#4-full-gradient-separation), [physical mechanism](../science/interpretation.md#4-why-transport-helps-one-task-and-restricts-the-other), [scope](../science/interpretation.md#6-scope-of-the-physical-statement), [literature boundary](../references/RELATED_WORK.md#literature-boundary).
+**Source pointers:** Anchor context: [§§IV.1–IV.3 and IX][larocca]. Project synthesis: [main results](../science/model.md#4-full-gradient-separation), [physical mechanism](../science/interpretation.md#4-why-transport-helps-one-task-and-restricts-the-other), [finite-edit scope](../science/sparse_edits.md#resources-and-comparison), [literature boundary](../references/RELATED_WORK.md#literature-boundary).
 
 [larocca]: https://arxiv.org/html/2405.00781v2

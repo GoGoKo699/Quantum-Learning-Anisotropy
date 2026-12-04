@@ -11,6 +11,7 @@ The result studied here compares logical density labels with logical phase label
 | Haar-averaged charge transport | Khemani, Vishwanath, and Huse, Section III.1.1, Eq. (15), Appendix C; Rakovszky, Pollmann, and von Keyserlingk, Section III | Established local averaging mechanism underlying the one-body transfer matrix |
 | Negative dependence under exclusion updates | Borcea, Brändén, and Liggett, Theorems 4.20 and 4.9 | External probabilistic input to the coherence upper bound |
 | Dataset-dependent gradient concentration | Thanasilp et al., Section III.1, Theorem 1; Section III.2, Proposition 1 | Distinguishes prediction moments from the label-weighted population gradient |
+| Finite cost differences | Arrasmith et al., Proposition 1 and Corollary 1 | Fixed displacements or independent initial points, compared with adaptive gate changes here |
 | Stochastic propagation of gradient moments | Monbroussou et al., Lemma 1; Appendix F.1–F.3, F.8 | Closely related proof technique with a different circuit and cost |
 | Measurement and readout orientation | Ait Haddou, Sections II, VII–VIII | Geometric comparison; its normalized score covariance differs from the task covariance here |
 | Noise-aligned coherence | Ugail and Howard, Sections 2.1–2.3, Theorems 1–2 | Fixed-state and perturbative noise setting |
@@ -48,6 +49,12 @@ Here the object is the derivative of the **balanced population loss**, after com
 **Carlos Ortiz Marrero, Mária Kieferová, and Nathan Wiebe**, [*Entanglement-Induced Barren Plateaus*](https://journals.aps.org/prxquantum/abstract/10.1103/PRXQuantum.2.040316), PRX Quantum **2**, 040316 (2021), [DOI](https://doi.org/10.1103/PRXQuantum.2.040316). Key: `OrtizMarreroKieferovaWiebe2021`.
 
 Proposition 1 and Theorem 3 of the [author manuscript](https://arxiv.org/pdf/2010.15968v2) connect visible/hidden entanglement and appropriate random-state assumptions to concentration and gradient suppression. The individual transverse examples here are complementary-string cats with one ebit across every nontrivial bipartition, so their input entanglement is not a volume-law hypothesis. Subsequent circuit evolution may generate substantial entanglement; the theorem here instead uses persistent distinguishability of the two evolving branch populations.
+
+## Finite changes and gradient-free access
+
+**Andrew Arrasmith, M. Cerezo, Piotr Czarnik, Lukasz Cincio, and Patrick J. Coles**, [*Effect of barren plateaus on gradient-free optimization*](https://quantum-journal.org/papers/q-2021-10-05-558/), Quantum **5**, 558 (2021). Key: `ArrasmithEtAl2021`.
+
+Proposition 1 bounds the variance of cost differences along a fixed parameter displacement with a randomized starting point. Corollary 1 treats independent random points. The [finite-change result](../science/sparse_edits.md) asks about a different interface with adaptively selected gate positions, arbitrary values in the full local conserving group, and access to a retained terminal subsystem. It bounds the reduced phase contrast simultaneously over those choices, then compares the number of specimens required by the two label axes. The fixed-displacement cost-difference bound does not furnish this simultaneous trace-distance estimate.
 
 ## Hamming-weight circuits and stochastic gradient propagation
 
