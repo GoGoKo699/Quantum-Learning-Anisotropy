@@ -27,6 +27,7 @@ statement; it is not a guarantee that a training algorithm succeeds.
 | Why does surviving density information suppress every phase derivative? | [Coherence bound](coherence_bound.md) |
 | Where does the polynomial population-gradient floor come from? | [Density transport](density_transport.md) |
 | What is the exact logical-axis geometry, and what changes with the loss? | [Loss and geometry](loss_and_geometry.md) |
+| What happens under finite gate replacements and wider terminal readout? | [Sparse gate changes and polarity testing](sparse_edits.md) |
 | How should the theorem and its resource limits be interpreted? | [Physical interpretation](interpretation.md) |
 | What do the explicit constants certify at finite size? | [Finite-size bounds](finite_size.md) |
 | Which ingredients and related results are established literature? | [Related work](../references/RELATED_WORK.md) |
@@ -391,6 +392,11 @@ upper bound on $`\mathbb E\mathcal G(L_X)`$, Markov gives
 At fixed diffusive depth, choosing an exponential threshold yields an
 exponentially small failure probability. The density expectation lower
 does not imply the analogous typical-initialization statement.
+
+**Finite gate changes.** The [polarity-testing experiment](sparse_edits.md)
+extends the phase obstruction to coordinated gate replacements and general
+measurements on selected terminal qubits. Its density test uses the signed
+readout margin and independently sampled initializations.
 
 ## 6. Scope of the conclusions
 

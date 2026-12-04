@@ -25,6 +25,15 @@ The density result is an ensemble moment, while the phase upper also yields
 typical small full gradients. Neither result is an optimizer-convergence
 claim.
 
+The [finite gate-change result](science/sparse_edits.md) turns the comparison
+into a shot-cost experiment. An unknown sign reverses the class assignments.
+Density polarity can be recovered with one-site measurements on independently
+drawn circuits, using a constant number of specimens at fixed confidence and
+fixed diffusive depth coefficient. Phase polarity requires exponentially
+many specimens or inspected draws even when each circuit may have a small
+constant times $`n/\log n`$ gates replaced and the controller may measure
+a small constant fraction of its output qubits jointly.
+
 ## Mechanism
 
 A macroscopic charge statistic still identifies the complementary branches
@@ -51,6 +60,7 @@ Start with the [model and exact results](science/model.md).
 | Conditional exclusion dynamics and the full phase-gradient upper | [Coherence bound](science/coherence_bound.md) |
 | Signed population response and the polynomial lower | [Density transport](science/density_transport.md) |
 | Logical-axis covariance, alternative losses, and measurement resources | [Loss and geometry](science/loss_and_geometry.md) |
+| Finite gate substitutions, subsystem readout, and polarity testing | [Sparse gate changes](science/sparse_edits.md) |
 | Physical meaning and the limits of a gradient diagnosis | [Interpretation](science/interpretation.md) |
 | Quantitative meaning of the explicit estimates | [Finite-size bounds](science/finite_size.md) |
 | Established ingredients and closely related results | [Related work](references/RELATED_WORK.md) and [bibliography](references/references.bib) |
@@ -84,7 +94,8 @@ python3 verification/run_all.py
 
 The suite checks Fourier identities, matching-switch counts, the native
 tangent basis, small-circuit projector and derivative bounds, and the exact
-encoder and decoder. [Verification instructions](verification/README.md)
+encoder and decoder, and finite instances of the gate-change proof.
+[Verification instructions](verification/README.md)
 state the requirements, tolerances, and scope of each check.
 The analytical and asymptotic claims rest on the written proofs and cited
 theorems, rather than finite enumeration.

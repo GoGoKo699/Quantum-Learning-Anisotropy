@@ -7,6 +7,7 @@ import platform
 
 import numpy as np
 
+from check_sparse_edits import check_sparse_edits
 from evaluate_bounds import evaluate_bounds
 from verify_components import (
     basis_and_conditional_density_checks,
@@ -40,6 +41,7 @@ def main():
         "fourier_bounds": fourier_checks(),
         "encoder_decoder": [check_encoder(4), check_encoder(8)],
         "analytic_bound_evaluation": evaluate_bounds(),
+        "sparse_edits": check_sparse_edits(),
     }
     args.output.parent.mkdir(parents=True, exist_ok=True)
     args.output.write_text(json.dumps(result, indent=2) + "\n", encoding="utf-8")

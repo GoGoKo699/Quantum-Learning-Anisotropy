@@ -20,6 +20,8 @@ an average input state, circuit, readout, and efficient encoder.
   marked Haar block, first-layer lower bound, and general-profile extension.
 - science/loss_and_geometry.md — Exact axial gradient covariance, operational
   loss versus other losses, probability consequences, and shot resources.
+- science/sparse_edits.md — Uniform finite gate replacement and terminal
+  subsystem bounds, adaptive polarity testing, and the charged density test.
 - science/interpretation.md — Physical synthesis and consequences permitted
   by the bounds.
 - science/finite_size.md — Stable evaluation of the explicit analytic bounds
