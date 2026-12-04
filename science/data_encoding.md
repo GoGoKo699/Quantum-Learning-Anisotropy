@@ -53,7 +53,7 @@ q_j=\langle z|Z_j|z\rangle
  +1,&a+1\le j\le a+n/2,\\
  -1,&\text{otherwise},
 \end{cases}
-\qquad 0\le j<n.
+\qquad 0\le j\lt n.
 ```
 
 Its computational bit at site $`j`$ is $`(1-q_j)/2`$. Choose a fixed wire permutation $`\Pi`$ that maps the alternating string $`|01\rangle^{\otimes m}`$ to $`|z\rangle`$. One deterministic choice matches source zero bits, in increasing site order, to zero-bit positions of $`z`$ in increasing order, and does the same for source one bits. If the associated site permutation is $`\pi`$, a source bit at $`j`$ moves to $`\pi(j)`$.

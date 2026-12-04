@@ -49,11 +49,11 @@ The definition of the loss also matters. Balanced labels remove the unlabeled re
 For the explicit fixed-weight nuisance source, at $`D=\lfloor\alpha n^2\rfloor`$ with fixed $`\alpha>1/\pi^2`$, the proved bounds give
 
 ```math
-\mathbb E\|\nabla_{\mathrm{nat}}L_Z\|^2
+\mathbb E\lVert \nabla_{\mathrm{nat}}L_Z\rVert^2
 \ge C_\alpha n^{-4},
 \qquad
-\mathbb E\|\nabla_{\mathrm{nat}}L_X\|^2,
-\ \mathbb E\|\nabla_{\mathrm{nat}}L_Y\|^2
+\mathbb E\lVert \nabla_{\mathrm{nat}}L_X\rVert^2,
+\ \mathbb E\lVert \nabla_{\mathrm{nat}}L_Y\rVert^2
 \le e^{-c_\alpha n}
 ```
 
@@ -70,10 +70,10 @@ K_{ab}=\mathbb E\!\left[
 An on-site input phase implements an arbitrary logical rotation about the control's density axis, independently of nuisance. Absorbing that phase into the first Haar layer preserves the circuit distribution and the left-tangent convention. Consequently,
 
 ```math
-K=\mathrm{diag}(\kappa_\perp,\kappa_\perp,\kappa_Z),
+K=\mathrm{diag}(\kappa_{\mathrm{ph}},\kappa_{\mathrm{ph}},\kappa_Z),
 \qquad
-\mathbb E\|\nabla_{\mathrm{nat}}L_u\|^2
-=\kappa_Zu_z^2+\kappa_\perp(u_x^2+u_y^2).
+\mathbb E\lVert \nabla_{\mathrm{nat}}L_u\rVert^2
+=\kappa_Zu_z^2+\kappa_{\mathrm{ph}}(u_x^2+u_y^2).
 ```
 
 The controlled separation is thus between orthogonal ways of encoding label information in the same logical qubit. This covariance is neither a neural tangent kernel indexed by individual examples nor a Fisher matrix, Hessian, or optimizer condition number. The comparison with measurement-score geometry is developed in [Ait Haddou, Sections II and VII–VIII](https://arxiv.org/html/2608.17085v1); that work holds the measurement fixed while changing the retained readout subspace, whereas this construction holds the local readout fixed and changes the task.
@@ -95,9 +95,9 @@ This controls the actual squared interference amplitude. Its conversion to a gra
 An upper bound on the transverse gradient energy gives a high-probability statement by Markov's inequality. If $`B_{n,D}`$ denotes the finite transverse upper bound, then
 
 ```math
-\Pr\!\left[\|\nabla L_X\|>\sqrt{B_{n,D}/\delta}\right]
+\Pr\!\left[\lVert \nabla L_X\rVert >\sqrt{B_{n,D}/\delta}\right]
 \le\delta,
-\qquad 0<\delta<1.
+\qquad 0\lt\delta\lt1.
 ```
 
 At fixed diffusive depth, one can choose both the gradient threshold and failure probability exponentially small. The same holds for $`Y`$. By contrast, a density second-moment lower bound alone does not show that a constant fraction of initializations have useful density gradients. It does not establish optimizer convergence, generalization, or a successful training trajectory. Operator-level initialization witnesses have related limitations; see [Kulshrestha et al., Sections II.4 and III.1](https://arxiv.org/html/2606.18515v1).

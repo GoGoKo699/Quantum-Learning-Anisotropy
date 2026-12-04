@@ -311,11 +311,11 @@ K_{ab}
 Then
 
 ```math
-K=\mathrm{diag}(\kappa_\perp,\kappa_\perp,\kappa_Z),
+K=\mathrm{diag}(\kappa_{\mathrm{ph}},\kappa_{\mathrm{ph}},\kappa_Z),
 \qquad
 \mathbb E\mathcal G(L_u)
 =\kappa_Zu_z^2+
-\kappa_\perp(u_x^2+u_y^2).
+\kappa_{\mathrm{ph}}(u_x^2+u_y^2).
 ```
 
 An onsite phase on the encoded control rail implements the same logical

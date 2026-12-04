@@ -173,7 +173,7 @@ The constant mode cancels. The $`k=1,n-1`$ pair contributes
 
 because $`a=n/4`$. The $`k=n/2`$ mode is zero when $`s\ge1`$.
 
-For $`2\le k<n/2`$,
+For $`2\le k\lt n/2`$,
 
 ```math
 \left(\frac{\lambda_k}{\lambda}\right)^s
@@ -277,7 +277,7 @@ f_j=\sin\left[\frac{2\pi}{n}\left(j-a-\frac12\right)\right],
 0<\beta\le1.
 ```
 
-Its mean profile obeys $`\|\bar q\|_\infty\le1`$ and
+Its mean profile obeys $`\lVert \bar q\rVert_\infty\le1`$ and
 $`\langle f,\bar q\rangle\ge\beta n`$. Define
 
 ```math

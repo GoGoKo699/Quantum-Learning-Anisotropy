@@ -122,7 +122,7 @@ G(\theta)=e^{-i\theta H}G,
 Every coordinate is evaluated at the same initialized circuit. There are $`M=3nD`$ coordinates when the zero identity derivative is retained. The native gradient energy is
 
 ```math
-\|\nabla_{\mathrm{nat}}L_u\|^2
+\lVert \nabla_{\mathrm{nat}}L_u\rVert^2
 =\sum_{G,H}(\partial_{G,H}L_u)^2.
 ```
 
@@ -137,14 +137,14 @@ The basis is
 Its generators have operator norm one, but their two-qubit Hilbert-Schmidt norms differ: the four diagonal generators have norm two, and the two hopping generators have norm $`\sqrt2`$. They are mutually Hilbert-Schmidt orthogonal. For the product metric obtained by normalizing each local basis to be Hilbert-Schmidt orthonormal, every loss satisfies
 
 ```math
-\frac14\|\nabla_{\mathrm{nat}}L_u\|^2
-\le\|\nabla_{\mathrm{HS}}L_u\|^2
-\le\frac12\|\nabla_{\mathrm{nat}}L_u\|^2.
+\frac14\lVert \nabla_{\mathrm{nat}}L_u\rVert^2
+\le\lVert \nabla_{\mathrm{HS}}L_u\rVert^2
+\le\frac12\lVert \nabla_{\mathrm{nat}}L_u\rVert^2.
 ```
 
 The polynomial-versus-exponential scaling therefore survives that fixed normalization change. No invariance under arbitrary size-dependent parameter rescaling or an arbitrary optimizer metric is asserted.
 
-Each coordinate obeys $`|\partial_{G,H}L_u|\le1`$. Indeed, the differentiated observable has norm at most $`2\|H\|\|Z_0\|=2`$, while $`\|\rho_{u,+}-\rho_{u,-}\|_1\le2`$ and the loss carries a factor $`1/4`$. In particular, the full energy is at most $`M`$.
+Each coordinate obeys $`|\partial_{G,H}L_u|\le1`$. Indeed, the differentiated observable has norm at most $`2\lVert H\rVert \lVert Z_0\rVert =2`$, while $`\lVert \rho_{u,+}-\rho_{u,-}\rVert_1\le2`$ and the loss carries a factor $`1/4`$. In particular, the full energy is at most $`M`$.
 
 ## 5. Mean-zero derivatives and exact axial covariance
 
@@ -170,7 +170,7 @@ It is a real symmetric positive-semidefinite matrix. The linear loss identity im
 ```math
 \nabla L_u=u_x\nabla L_X+u_y\nabla L_Y+u_z\nabla L_Z,
 \qquad
-\mathbb E\|\nabla L_u\|^2=u^TKu.
+\mathbb E\lVert \nabla L_u\rVert^2=u^TKu.
 ```
 
 To establish the exact axial symmetry, use the physical image $`j_c=\pi(0)`$ of the first rail's left site. Its occupation on the encoded computational branches is the control bit $`b`$, independently of nuisance. Thus the input phase
@@ -194,8 +194,8 @@ All loss gradients therefore rotate together under arbitrary logical rotations i
 
 ```math
 K=\begin{pmatrix}
-\kappa_\perp&0&0\\
-0&\kappa_\perp&0\\
+\kappa_{\mathrm{ph}}&0&0\\
+0&\kappa_{\mathrm{ph}}&0\\
 0&0&\kappa_Z
 \end{pmatrix},
 ```
@@ -203,8 +203,8 @@ K=\begin{pmatrix}
 and
 
 ```math
-\mathbb E\|\nabla_{\mathrm{nat}}L_u\|^2
-=\kappa_\perp(u_x^2+u_y^2)+\kappa_Zu_z^2.
+\mathbb E\lVert \nabla_{\mathrm{nat}}L_u\rVert^2
+=\kappa_{\mathrm{ph}}(u_x^2+u_y^2)+\kappa_Zu_z^2.
 ```
 
 This matrix compares three population-loss gradient vectors at initialization. A per-example neural tangent kernel, Hessian, Fisher matrix, and optimizer condition number are different objects. No training-time evolution of this matrix is established here.
@@ -214,43 +214,41 @@ This matrix compares three population-loss gradient vectors at initialization. A
 For the explicit fixed-weight source, define
 
 ```math
-c_n=\cos(2\pi/n),
-\qquad
-m_*=[\beta n-\pi]_+,
-\qquad
+\begin{aligned}
+c_n&=\cos(2\pi/n), \qquad m_*=[\beta n-\pi]_+,\\
 \varepsilon_{n,D}
-=\min\left\{1,4\exp\!\left[-\frac{m_*^2c_n^{2D}}{8n}\right]\right\},
-\qquad
-B_{n,D}=M\varepsilon_{n,D}.
+&=\min\left\{1,4\exp\!\left[-\frac{m_*^2c_n^{2D}}{8n}\right]\right\},\\
+B_{n,D}&=M\varepsilon_{n,D}.
+\end{aligned}
 ```
 
 The coherence theorem gives
 
 ```math
-\mathbb E\|\nabla L_X\|^2\le B_{n,D},
+\mathbb E\lVert \nabla L_X\rVert^2\le B_{n,D},
 \qquad
-\mathbb E\|\nabla L_Y\|^2\le B_{n,D}.
+\mathbb E\lVert \nabla L_Y\rVert^2\le B_{n,D}.
 ```
 
 Markov's inequality yields, for every $`\delta\in(0,1)`$,
 
 ```math
-\Pr\!\left(\|\nabla L_X\|>\sqrt{B_{n,D}/\delta}\right)
+\Pr\!\left(\lVert \nabla L_X\rVert >\sqrt{B_{n,D}/\delta}\right)
 \le\delta.
 ```
 
 There is also a simultaneous statement for every transverse logical axis. Since
 
 ```math
-\sup_{u_z=0,\,\|u\|=1}\|\nabla L_u\|^2
-\le\|\nabla L_X\|^2+\|\nabla L_Y\|^2,
+\sup_{u_z=0,\,\lVert u\rVert =1}\lVert \nabla L_u\rVert^2
+\le\lVert \nabla L_X\rVert^2+\lVert \nabla L_Y\rVert^2,
 ```
 
 one has
 
 ```math
 \Pr\!\left(
-\sup_{u_z=0,\,\|u\|=1}\|\nabla L_u\|
+\sup_{u_z=0,\,\lVert u\rVert =1}\lVert \nabla L_u\rVert 
 >\sqrt{2B_{n,D}/\delta}\right)\le\delta.
 ```
 
@@ -261,7 +259,7 @@ At $`D=\lfloor\alpha n^2\rfloor`$ for fixed $`\alpha>0`$, the bound has $`B_{n,D
 The same amplitude argument controls the initialized classification advantage:
 
 ```math
-\sup_{u_z=0,\,\|u\|=1}|L_u-1/2|^2
+\sup_{u_z=0,\,\lVert u\rVert =1}|L_u-1/2|^2
 =\frac{|\bar A|^2}{4},
 \qquad
 \mathbb E|\bar A|^2\le\varepsilon_{n,D}.
@@ -274,7 +272,7 @@ Therefore the transverse classifier is close to error $`1/2`$ at most random ini
 For $`s=D-1\ge\lceil n^2/\pi^2\rceil`$, the first-layer wall coordinate gives
 
 ```math
-\mathbb E\|\nabla L_Z\|^2
+\mathbb E\lVert \nabla L_Z\rVert^2
 \ge b_{n,D}
 :=\frac83(1-2p)^2n^{-4}\lambda_1^{2(D-1)},
 \qquad

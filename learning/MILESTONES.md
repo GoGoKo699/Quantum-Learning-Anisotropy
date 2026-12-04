@@ -363,7 +363,7 @@ The allocation is **12 background/preliminaries milestones and 18 narrative/inno
 
 **Central question:** How do the density and phase bounds combine into a geometric statement for every logical label axis?
 
-**Understanding target:** Define the three-axis population-gradient covariance. Explain why an input phase on the encoded control rail implements the same logical Z rotation for every nuisance value, and why right absorption preserves all fixed left-tangent coordinates. Relate this symmetry to equal transverse responses, zero cross terms, and the axis dependence $`\kappa_\perp(u_x^2+u_y^2)+\kappa_Zu_z^2`$.
+**Understanding target:** Define the three-axis population-gradient covariance. Explain why an input phase on the encoded control rail implements the same logical Z rotation for every nuisance value, and why right absorption preserves all fixed left-tangent coordinates. Relate this symmetry to equal transverse responses, zero cross terms, and the axis dependence $`\kappa_{\mathrm{ph}}(u_x^2+u_y^2)+\kappa_Zu_z^2`$.
 
 **Dependencies and story role:** Depends on M03, M10, M14, M22, and M24. It joins both proof mechanisms into the central task-space anisotropy.
 
