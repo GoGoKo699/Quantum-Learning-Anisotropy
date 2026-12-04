@@ -34,13 +34,13 @@ B_Z=\frac{8(1-2p)^2}{3n^4}\lambda_1^{2(D-1)},
 ```
 
 ```math
-B_\perp=M\min\left\{1,\,
+B_{\mathrm{ph}}=M\min\left\{1,\,
 4\exp\left[-\frac{m_*^2c_n^{2r_D}}{8n}\right]+e^{-2n}
 \right\}.
 ```
 
 They obey $`\mathbb E\mathcal G_Z\ge B_Z`$ and
-$`\mathbb E\mathcal G_X,\mathbb E\mathcal G_Y\le B_\perp`$.
+$`\mathbb E\mathcal G_X,\mathbb E\mathcal G_Y\le B_{\mathrm{ph}}`$.
 The density proof also supplies a stronger finite floor retaining
 $`\sin^2(\pi/n)`$; the table uses the simpler displayed bound.
 
@@ -50,7 +50,7 @@ Because $`B_Z>0`$, their ratio gives the valid implication
 \frac{\mathbb E\mathcal G_X}{\mathbb E\mathcal G_Z},
 \quad
 \frac{\mathbb E\mathcal G_Y}{\mathbb E\mathcal G_Z}
-\le\frac{B_\perp}{B_Z}.
+\le\frac{B_{\mathrm{ph}}}{B_Z}.
 ```
 
 This is a comparison of ensemble moments. It does not compare the two
@@ -62,7 +62,7 @@ The following values are rounded from
 [the recorded verification output](../verification/reference_result.json).
 A negative logarithm means that the bound is smaller than one.
 
-| Qubits $`n`$ | Matching layers $`D`$ | $`\log_{10}B_Z`$ | $`\log_{10}B_\perp`$ |
+| Qubits $`n`$ | Matching layers $`D`$ | $`\log_{10}B_Z`$ | $`\log_{10}B_{\mathrm{ph}}`$ |
 |---:|---:|---:|---:|
 | 256 | 8,192 | −10.531 | 6.799 |
 | 1,024 | 131,072 | −12.937 | 8.605 |
@@ -74,7 +74,7 @@ At the first two sizes the phase estimate is only the trivial total
 coordinate bound $`M`$. At 4,096 and 16,384 qubits it improves on $`M`$
 but still does not certify phase energy below the density floor. At the
 last displayed size it certifies
-$`B_\perp/B_Z\approx1.24\times10^{-8}`$.
+$`B_{\mathrm{ph}}/B_Z\approx1.24\times10^{-8}`$.
 These are bounds, so the physical energies need not be close to either
 number.
 

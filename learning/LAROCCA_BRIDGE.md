@@ -548,9 +548,9 @@ phase on the right of the corresponding first-layer Haar gate preserves
 both the ensemble and the fixed left-tangent directions. Consequently,
 
 ```math
-K=\mathrm{diag}(\kappa_\perp,\kappa_\perp,\kappa_Z),\qquad
+K=\mathrm{diag}(\kappa_{\mathrm{ph}},\kappa_{\mathrm{ph}},\kappa_Z),\qquad
 \mathbb E\mathcal G_u
-=\kappa_Zu_z^2+\kappa_\perp(u_x^2+u_y^2).
+=\kappa_Zu_z^2+\kappa_{\mathrm{ph}}(u_x^2+u_y^2).
 ```
 
 This is axial symmetry of an ensemble covariance. It does not assert
